@@ -13,7 +13,8 @@ public class TokenGenerator {
     private final RestClient restClient;
 
     public TokenGenerator(RestClient.Builder restClient) {
-        this.restClient = restClient.baseUrl("http://localhost:8079").build();
+        this.restClient = restClient.baseUrl("http://ecomm-svc.ecomm.svc.cluster.local:8079").build();
+//        this.restClient = restClient.baseUrl("http://localhost:8079").build();
     }
 
     private record LoginRequest(

@@ -22,7 +22,7 @@ public class CustomRestClient {
     @Profile("prod")
     RestClient prodRestClient(){
         return RestClient.create(
-                URI.create("http://ecomm-app-svc:8079")
+                URI.create("http://ecomm-svc.ecomm.svc.cluster.local:8079")
         );
     }
 
